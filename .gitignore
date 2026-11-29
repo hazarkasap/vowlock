@@ -26,3 +26,5 @@ app/src/lib/vowlock.mock.ts
 .jcode/
 .mcp.json
 opencode.json
+docs/vowlock-demo.mp4
+docs/assets/logo-original.png
