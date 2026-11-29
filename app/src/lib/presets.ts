@@ -1,0 +1,2 @@
+export const DEMO_CHARITY_ADDRESS =
+  "GDDMwNyyx8uB6zrqwBFHjLLG3TBYk2F8Az4yrQC5RzMp";
