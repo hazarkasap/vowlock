@@ -8,6 +8,8 @@ SOL goes to a **beneficiary** you chose up front (a charity, a club fund, a frie
 
 Built for the Dev3pack Global Hackathon (Malatya Build Station).
 
+- **Live demo:** https://vowlock-bound-pay.vercel.app (Solana devnet, use Phantom/Solflare on Devnet)
+- **Demo video:** https://vimeo.com/1250930736/0d1ebc8669
 - **Program (devnet):** [`DhNj8eYUiNodZ8PJDMj5s2M8MBfCfwzPcpsSpaJhPMGJ`](https://explorer.solana.com/address/DhNj8eYUiNodZ8PJDMj5s2M8MBfCfwzPcpsSpaJhPMGJ?cluster=devnet)
 - **Stack:** Anchor 1.2 (Rust) · Next.js · TypeScript · Tailwind · Solana Wallet Adapter
 
